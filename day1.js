@@ -1,3 +1,4 @@
+"use strict";
 let name = "ARK", age = 26, city = "York";
 console.log(`I am ${name}`);
 
