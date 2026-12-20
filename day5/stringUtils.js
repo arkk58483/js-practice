@@ -13,5 +13,8 @@ const capitalize = (str) => {
 };
 const truncate = (str, max) => str.slice(0, max)+"...";
 const countWords = (str) => str.trim().split(' ').filter((element) => element != '').length;
+const isAnagram = (str1, str2) => {
+    return str1.toLowerCase().split('').filter((element) => element != ' ').sort((a, b)=> a.localeCompare(b)).join() == str2.toLowerCase().split('').filter((element) => element != ' ').sort((a, b)=> a.localeCompare(b)).join();
+};
 
-export { reverseString, isPalindrome, capitalize, truncate, countWords };
+export { reverseString, isPalindrome, capitalize, truncate, countWords, isAnagram };
