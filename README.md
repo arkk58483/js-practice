@@ -1,10 +1,21 @@
 # JavaScript Practice
 
-## Day 1: Variables and Types
-## Day 2: Conditionals, Loops and Functions
-## Day 3: Objects, Destructuring and Spread
-## Day 4: Array Methods
-## Day 5: Strings, modules (import/export), Git basics
+## JavaScript practice (Days 1-5)
+
+Daily exercises from my JavaScript fundamentals roadmap. Run any file with `node <file>`.
+
+| Day | File | Topics |
+|-----|------|--------|
+| 1 | `day1.js` | Variables, data types, operators, type coercion, template literals |
+| 2 | `day2.js` | Conditionals, loops, functions, arrow functions, FizzBuzz, primes |
+| 3 | `day3.js` | Objects, destructuring, spread/rest, `this`, shallow vs deep copy |
+| 4 | `day4.js` | Array methods: `map`, `filter`, `find`, `reduce`, `sort`, `groupBy` |
+| 5 | `day5/` | String utilities, ES modules (named and default exports), Git branching |
+
+Run Day 5 with `node day5/main.js` (needs `"type": "module"` in `package.json`).basics
+
+---------------
+
 ## Day 6: Todo app (CLI)
 
 A command-line todo manager built with Node.js. Todos are saved to `todos.json` in the folder you run the command from.
