@@ -141,6 +141,11 @@ function renderList() {
     removeBtn.textContent = 'Remove';
 
     // Remove item by ID and re-render
+    /* Closure: This click handler captures and remembers the specific `item` 
+     * from its `forEach` iteration, as well as a live reference to `lst`.
+     * Even long after `renderList()` finishes executing, clicking the button 
+     * accesses the current `lst` variable (not an old snapshot) and filters out that exact `item.id`.
+     */
     removeBtn.addEventListener('click', () => {
       lst = lst.filter((entry) => entry.id !== item.id);
       renderList();
