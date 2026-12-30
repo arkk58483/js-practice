@@ -1,3 +1,7 @@
+/**
+ * localStorage only stores strings, so I convert data with JSON.stringify before saving and JSON.parse after loading,
+ *  otherwise numbers come back as strings and objects become "[object Object]". 
+ */
 // 1. Safe helpers
 const safeParse = (raw, fallback = null, label = "value") => {
   try {
