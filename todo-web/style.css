@@ -1,0 +1,157 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f5f7fa;
+  color: #1e293b;
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+  margin: 0;
+}
+
+main {
+  width: 100%;
+  max-width: 460px;
+  background: #ffffff;
+  padding: 1.75rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+  margin: 0 0 1.25rem;
+  font-size: 1.5rem;
+}
+
+#add-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+#new-title {
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+#new-title:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  padding: 0.5rem 0.85rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+button:hover {
+  background: #e2e8f0;
+}
+
+#add-form button {
+  background: #3b82f6;
+  border-color: #3b82f6;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+#add-form button:hover {
+  background: #2563eb;
+}
+
+#filters {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+#filters button.active {
+  background: #1e293b;
+  border-color: #1e293b;
+  color: #ffffff;
+}
+
+#list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+#list li {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.65rem 0.25rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+#list li.empty-state {
+  justify-content: center;
+  color: #94a3b8;
+  padding: 1.5rem 0;
+}
+
+.todo-title {
+  flex: 1;
+  word-break: break-word;
+  cursor: text;
+}
+
+#list li.done .todo-title {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.edit-input {
+  flex: 1;
+  padding: 0.3rem 0.5rem;
+  font-size: 0.95rem;
+  border: 1px solid #3b82f6;
+  border-radius: 4px;
+}
+
+#list button[data-action="delete"] {
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 1.15rem;
+  padding: 0.15rem 0.45rem;
+}
+
+#list button[data-action="delete"]:hover {
+  color: #ef4444;
+  background: #fee2e2;
+}
+
+main > p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.hidden {
+  display: none;
+}
+
+.todo-title:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
