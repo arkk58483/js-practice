@@ -2,7 +2,7 @@
 
 A todo app in plain HTML, CSS and JavaScript (ES modules), with no frameworks or build step. Todos are saved in `localStorage`, so they survive reloads.
 
-**Live demo:** <PASTE YOUR LIVE LINK HERE>
+**Live demo:** https://arkk58483.github.io/js-practice/todo-web/
 
 ## Features
 
